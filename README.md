@@ -161,7 +161,7 @@ y = 9   ##########
 | Задача | Какие файлы изменили | Что удалили: класс, метод, свойство, строка |
 |---|---|---|
 | 1. Мёртвый код |ldRenderer.cs, GameMap.cs, Inventory.cs, Shop.cs |Класс OldRenderer, методы CountWalls, Swap, CheapestPrice |
-| 2. Неиспользуемые данные | | |
+| 2. Неиспользуемые данные |Monster.cs, Catalog.cs, Player.cs, Game.cs |Свойства Speed, Steps, LastCommand; параметр speed конструктора Monster и аргументы скорости в Catalog |
 | 3. Одна формула урона | | |
 
 ## Как выполнить
